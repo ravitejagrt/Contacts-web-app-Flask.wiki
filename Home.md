@@ -16,7 +16,7 @@ The application is pretty simple to use and self-explanatory. Follow the instruc
 
 The application looks as shown in the image below.
 
-
+![MS3-Contacts Employees page](https://user-images.githubusercontent.com/13673842/74936291-e1c31300-53b7-11ea-9016-1c43373844d4.png)
 
 In order to run this application successfully, the ms3-contacts Mulesoft application should be running and properly configured in this web application. The data retrieval, create, update and deletion process from the web page happens only through the API exposed from the Mule application. The following are the APIs that are exposed using MuleSoft.
 * /employee
