@@ -13,5 +13,5 @@ The following are the APIs that are exposed using MuleSoft.
 * /identification/{id}/address
 * /identification/{id}/communication
 
-![API Console](https://northcentralus1-mediap.svc.ms/transform/thumbnail?provider=spo&inputFormat=png&cs=fFNQTw&docid=https%3A%2F%2Fpaceuniversity-my.sharepoint.com%3A443%2F_api%2Fv2.0%2Fdrives%2Fb!G4MZo_O4NEWy4K3vDc_Vma2Zg58lt9tEmcaGt4vZPoG_bhBYmJNjQ4QQgDM4rQIW%2Fitems%2F01NKJ33BNARITXHNT4WZALRTR5OTISC3R4%3Fversion%3DPublished&encodeFailures=1&ctag=%22c%3A%7B73278AA0-7CB6-40B6-B8CE-3D74D1216E3C%7D%2C2%22&srcWidth=&srcHeight=&width=1920&height=893&action=Access)
+[API Console](https://northcentralus1-mediap.svc.ms/transform/thumbnail?provider=spo&inputFormat=png&cs=fFNQTw&docid=https%3A%2F%2Fpaceuniversity-my.sharepoint.com%3A443%2F_api%2Fv2.0%2Fdrives%2Fb!G4MZo_O4NEWy4K3vDc_Vma2Zg58lt9tEmcaGt4vZPoG_bhBYmJNjQ4QQgDM4rQIW%2Fitems%2F01NKJ33BNARITXHNT4WZALRTR5OTISC3R4%3Fversion%3DPublished&encodeFailures=1&ctag=%22c%3A%7B73278AA0-7CB6-40B6-B8CE-3D74D1216E3C%7D%2C2%22&srcWidth=&srcHeight=&width=1920&height=893&action=Access)
 
