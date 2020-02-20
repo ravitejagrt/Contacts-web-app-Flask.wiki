@@ -7,6 +7,13 @@ The basic functionality this web app provides is to manage MS3 employee's contac
 * Address details
 * Communication details
 
+The application is pretty simple to use and self-explanatory. Follow the instructions in the readme file in the project repository to run it. The following CRUD operations can be performed from the web applications. 
+1. View all employees
+2. View each employee address and communication details
+3. Create or add an employee with address and communication details
+4. Modify or update employee details
+5. Delete employee details
+
 The following are the APIs that are exposed using MuleSoft.
 * /employee
 * /identification
