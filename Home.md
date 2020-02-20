@@ -14,7 +14,11 @@ The application is pretty simple to use and self-explanatory. Follow the instruc
 4. Modify or update employee details
 5. Delete employee details
 
-The following are the APIs that are exposed using MuleSoft.
+The application looks as shown in the image below.
+
+
+
+In order to run this application successfully, the ms3-contacts Mulesoft application should be running and properly configured in this web application. The data retrieval, create, update and deletion process from the web page happens only through the API exposed from the Mule application. The following are the APIs that are exposed using MuleSoft.
 * /employee
 * /identification
 * /identification/{id}/address
